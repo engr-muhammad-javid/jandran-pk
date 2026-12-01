@@ -1,0 +1,207 @@
+[
+  {
+    "route": "/",
+    "lighthouse": "13.6.0",
+    "measured": "2026-12-01T16:48:11.369Z",
+    "categories": {
+      "performance": 78,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "failedAudits": [
+      "largest-contentful-paint",
+      "max-potential-fid",
+      "errors-in-console",
+      "interactive",
+      "unsized-images",
+      "aria-prohibited-attr",
+      "unused-javascript",
+      "is-crawlable",
+      "cache-insight",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "legacy-javascript-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lcpMs": 6319.314625,
+    "cls": 0
+  },
+  {
+    "route": "/concept-01",
+    "lighthouse": "13.6.0",
+    "measured": "2026-12-01T16:48:17.381Z",
+    "categories": {
+      "performance": 80,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "failedAudits": [
+      "largest-contentful-paint",
+      "max-potential-fid",
+      "errors-in-console",
+      "interactive",
+      "redirects",
+      "mainthread-work-breakdown",
+      "bootup-time",
+      "unused-css-rules",
+      "unused-javascript",
+      "is-crawlable",
+      "cache-insight",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "legacy-javascript-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lcpMs": 5253.4699,
+    "cls": 0
+  },
+  {
+    "route": "/concept-02",
+    "lighthouse": "13.6.0",
+    "measured": "2026-12-01T16:48:23.267Z",
+    "categories": {
+      "performance": 80,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "failedAudits": [
+      "largest-contentful-paint",
+      "max-potential-fid",
+      "errors-in-console",
+      "interactive",
+      "redirects",
+      "unused-css-rules",
+      "unused-javascript",
+      "is-crawlable",
+      "cache-insight",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "legacy-javascript-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lcpMs": 5352.23635,
+    "cls": 0
+  },
+  {
+    "route": "/concept-03",
+    "lighthouse": "13.6.0",
+    "measured": "2026-12-01T16:48:29.085Z",
+    "categories": {
+      "performance": 82,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "failedAudits": [
+      "largest-contentful-paint",
+      "max-potential-fid",
+      "errors-in-console",
+      "interactive",
+      "redirects",
+      "unused-css-rules",
+      "unused-javascript",
+      "is-crawlable",
+      "cache-insight",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "legacy-javascript-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lcpMs": 4810.73935,
+    "cls": 0
+  },
+  {
+    "route": "/concept-04",
+    "lighthouse": "13.6.0",
+    "measured": "2026-12-01T16:48:34.863Z",
+    "categories": {
+      "performance": 80,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "failedAudits": [
+      "largest-contentful-paint",
+      "max-potential-fid",
+      "errors-in-console",
+      "interactive",
+      "redirects",
+      "unused-css-rules",
+      "unused-javascript",
+      "is-crawlable",
+      "cache-insight",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "legacy-javascript-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lcpMs": 5339.123699999999,
+    "cls": 0
+  },
+  {
+    "route": "/concept-05",
+    "lighthouse": "13.6.0",
+    "measured": "2026-12-01T16:48:40.645Z",
+    "categories": {
+      "performance": 87,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "failedAudits": [
+      "largest-contentful-paint",
+      "max-potential-fid",
+      "errors-in-console",
+      "interactive",
+      "redirects",
+      "unused-css-rules",
+      "unused-javascript",
+      "is-crawlable",
+      "cache-insight",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "legacy-javascript-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lcpMs": 3977.2556999999997,
+    "cls": 0
+  },
+  {
+    "route": "/concept-06",
+    "lighthouse": "13.6.0",
+    "measured": "2026-12-01T16:48:46.280Z",
+    "categories": {
+      "performance": 80,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "failedAudits": [
+      "largest-contentful-paint",
+      "max-potential-fid",
+      "errors-in-console",
+      "interactive",
+      "redirects",
+      "unused-css-rules",
+      "unused-javascript",
+      "is-crawlable",
+      "cache-insight",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "legacy-javascript-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lcpMs": 5206.9983,
+    "cls": 0
+  }
+]

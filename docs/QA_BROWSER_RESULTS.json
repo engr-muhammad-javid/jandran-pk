@@ -1,0 +1,1073 @@
+{
+  "started": "2026-12-01T16:45:36.393Z",
+  "widths": [
+    375,
+    390,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "checks": [
+    {
+      "name": "Capture all six real desktop and mobile homepages",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-01",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-02",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-03",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/about",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/values",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/products-services",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/hse",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/opportunities",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/gallery",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/careers",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/contact",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-04/privacy",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/about",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/values",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/products-services",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/hse",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/opportunities",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/gallery",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/careers",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/contact",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-05/privacy",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/about",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/values",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/products-services",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/hse",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/opportunities",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/gallery",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/careers",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/contact",
+      "passed": true
+    },
+    {
+      "name": "Direct route, semantics and link targets /concept-06/privacy",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-01",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-02",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-03",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/about",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/values",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/products-services",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/hse",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/opportunities",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/gallery",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/careers",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/contact",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-04/privacy",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/about",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/values",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/products-services",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/hse",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/opportunities",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/gallery",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/careers",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/contact",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-05/privacy",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/about",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/values",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/products-services",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/hse",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/opportunities",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/gallery",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/careers",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/contact",
+      "passed": true
+    },
+    {
+      "name": "375px horizontal fit /concept-06/privacy",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-01",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-02",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-03",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/about",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/values",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/products-services",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/hse",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/opportunities",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/gallery",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/careers",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/contact",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-04/privacy",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/about",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/values",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/products-services",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/hse",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/opportunities",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/gallery",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/careers",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/contact",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-05/privacy",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/about",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/values",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/products-services",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/hse",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/opportunities",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/gallery",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/careers",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/contact",
+      "passed": true
+    },
+    {
+      "name": "390px horizontal fit /concept-06/privacy",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-01",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-02",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-03",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/about",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/values",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/products-services",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/hse",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/opportunities",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/gallery",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/careers",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/contact",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-04/privacy",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/about",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/values",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/products-services",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/hse",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/opportunities",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/gallery",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/careers",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/contact",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-05/privacy",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/about",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/values",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/products-services",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/hse",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/opportunities",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/gallery",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/careers",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/contact",
+      "passed": true
+    },
+    {
+      "name": "768px horizontal fit /concept-06/privacy",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-01",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-02",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-03",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/about",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/values",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/products-services",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/hse",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/gallery",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/careers",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/contact",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-04/privacy",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/about",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/values",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/products-services",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/hse",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/gallery",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/careers",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/contact",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-05/privacy",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/about",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/values",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/products-services",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/hse",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/gallery",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/careers",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/contact",
+      "passed": true
+    },
+    {
+      "name": "1024px horizontal fit /concept-06/privacy",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-01",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-02",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-03",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/about",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/values",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/products-services",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/hse",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/gallery",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/careers",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/contact",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-04/privacy",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/about",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/values",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/products-services",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/hse",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/gallery",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/careers",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/contact",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-05/privacy",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/about",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/values",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/products-services",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/hse",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/gallery",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/careers",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/contact",
+      "passed": true
+    },
+    {
+      "name": "1440px horizontal fit /concept-06/privacy",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-01",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-02",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-03",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/about",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/values",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/products-services",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/hse",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/gallery",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/careers",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/contact",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-04/privacy",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/about",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/values",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/products-services",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/hse",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/gallery",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/careers",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/contact",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-05/privacy",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/about",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/values",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/products-services",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/fuel-stations",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/hse",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/opportunities",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/gallery",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/careers",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/contact",
+      "passed": true
+    },
+    {
+      "name": "1920px horizontal fit /concept-06/privacy",
+      "passed": true
+    },
+    {
+      "name": "Controls, validation, privacy and directory",
+      "passed": true
+    },
+    {
+      "name": "Unknown route returns a real 404 with recovery navigation",
+      "passed": true
+    },
+    {
+      "name": "Zero console errors",
+      "passed": true
+    },
+    {
+      "name": "Zero requests to third-party origins",
+      "passed": true
+    }
+  ],
+  "metrics": [],
+  "consoleErrors": [],
+  "browser": "159.0.8154.6",
+  "ended": "2026-12-01T16:48:08.895Z"
+}
