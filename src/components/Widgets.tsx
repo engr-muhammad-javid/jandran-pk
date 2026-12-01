@@ -33,14 +33,12 @@ export function Gallery() {
     <p className="jw-note">Illustrative imagery for design review. The scenes depict concepts for future development.</p>
     <div className="jw-gallery-grid">
       {scenes.map((item, index) => <button type="button" key={item.src} className="jw-tile" onClick={event => open(index, event.currentTarget)} aria-label={`Enlarge ${item.title}`}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={item.src.replace('.webp', '-sm.webp')} srcSet={`${item.src.replace('.webp', '-sm.webp')} 720w, ${item.src} 1440w`} sizes="(max-width: 650px) 50vw, 33vw" width={720} height={405} loading="lazy" alt={item.alt} />
         <span>{item.title}</span>
       </button>)}
     </div>
     <dialog ref={dialog} className="jw-lightbox" aria-label="Illustrative image viewer" aria-describedby={caption} onKeyDown={keys} onClose={() => returnFocus.current?.focus()}>
       <div className="jw-viewer-top"><span>Illustrative gallery</span><button type="button" onClick={() => dialog.current?.close()}>Close</button></div>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={scene.src} alt={scene.alt} loading="lazy" width={1080} height={720} />
       <div className="jw-viewer-bottom"><div aria-live="polite" id={caption}><strong>{scene.title}</strong><small>Image {active + 1} of {scenes.length}</small></div>
         <div className="jw-viewer-actions"><button type="button" onClick={() => change(-1)}>Previous</button><button type="button" onClick={() => change(1)}>Next</button></div>

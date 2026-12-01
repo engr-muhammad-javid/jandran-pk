@@ -25,7 +25,7 @@ async function check(name, fn) {
   }
 }
 async function visit(page, route) {
-  const response = await page.goto(new URL(route, base).href, { waitUntil: 'networkidle' });
+  const response = await page.goto(new URL(route, base).href, { waitUntil: 'load' });
   assert.equal(response.status(), 200, route);
   await page.evaluate(() => document.fonts.ready);
 }

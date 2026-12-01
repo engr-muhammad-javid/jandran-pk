@@ -13,7 +13,7 @@ const chrome = await launch({
 });
 const rows = [];
 try {
-  for (const route of ['/', ...Array.from({ length: 6 }, (_, i) => '/concept-0' + (i + 1))]) {
+  for (const route of ['/', ...Array.from({ length: 6 }, (_, i) => '/concept-0' + (i + 1) + '/')]) {
     const report = await lighthouse(new URL(route, base).href, {
       port: chrome.port, logLevel: 'error', output: 'json', onlyCategories: ['performance', 'accessibility', 'best-practices', 'seo'],
     });

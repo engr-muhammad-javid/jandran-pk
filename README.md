@@ -4,6 +4,8 @@ Management design review for Jandran Petroleum Services (Pvt) Ltd, Pakistan. The
 
 Use Node 24 LTS. Run `npm install`, `npm run dev` and open the local URL printed by Next. Run `npm run typecheck`, `npm run lint` and `npm run build` to validate. The production export is in `out/`.
 
+For a prebuilt management copy, see [Review instructions](docs/REVIEW_INSTRUCTIONS.md).
+
 ## Project map
 
 * `src/concepts/` holds the concept layouts and scoped styles.

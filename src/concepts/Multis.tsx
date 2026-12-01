@@ -52,7 +52,7 @@ const imageDescriptions: Record<number, string> = {
 };
 function Scene({n, hero=false, caption=true}:{n:number, hero?:boolean, caption?:boolean}) {
   return <figure className={'mx-scene' + (hero?' mx-heroscene':'')}>
-    <Image src={'/images/scene-'+n+'.webp'} alt={imageDescriptions[n]} fill unoptimized loading={hero?'eager':'lazy'} fetchPriority={hero?'high':undefined} sizes="(max-width: 760px) 100vw, 66vw" />
+    <picture><source media="(max-width:760px)" srcSet={'/images/scene-'+n+'-sm.webp'}/><img className="mx-scene-photo" src={'/images/scene-'+n+'.webp'} alt={imageDescriptions[n]} width={1440} height={960} loading={hero?'eager':'lazy'} fetchPriority={hero?'high':undefined} /></picture>
     {caption && <figcaption>Concept imagery</figcaption>}
   </figure>;
 }

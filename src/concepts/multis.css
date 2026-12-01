@@ -207,3 +207,5 @@
  .mx .mx-menu nav {max-height:65vh;}
 }
 @media(prefers-reduced-motion:reduce){.mx *, .mx *:before,.mx *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important;}}
+
+.mx .mx-scene-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

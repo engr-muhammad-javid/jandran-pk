@@ -25,7 +25,7 @@ const offerings = [
   { icon: Handshake, name: "Dealer enquiries", body: "A proposed enquiry route for landowners and prospective dealers to discuss site suitability and the assessment process." },
 ];
 function Photo({ n, eager = false, className = "" }: { n: number; eager?: boolean; className?: string }) {
-  return <img className={className} src={`/images/scene-${n}.webp`} alt={scenes[n - 1].alt} loading={eager ? "eager" : "lazy"} decoding="async" fetchPriority={eager ? "high" : "auto"} width={1280} height={720}/>;
+  return <img className={className} src={`/images/scene-${n}.webp`} srcSet={`/images/scene-${n}-sm.webp 720w, /images/scene-${n}.webp 1440w`} sizes="(max-width:760px) 100vw, 70vw" alt={scenes[n - 1].alt} loading={eager ? "eager" : "lazy"} decoding="async" fetchPriority={eager ? "high" : "auto"} width={1280} height={720}/>;
 }
 function Brand() {
   return <a className="sg-brand" href="#top" aria-label="Jandran, back to top"><img src="/brand/logo.webp" width={130} height={65} alt="Jandran"/></a>;

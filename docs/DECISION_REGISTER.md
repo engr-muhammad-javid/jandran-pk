@@ -6,3 +6,4 @@
 * Keep forms and directory search in browser memory. Sample records carry explicit labels.
 * Keep the company domain outside the preview deployment. Hosting requires a suitable existing commercial team.
 * Source uses British English. Future Urdu support needs translated content, an RTL document direction and a visual review at every breakpoint.
+* The reachable Vercel account returned Hobby as its billing plan. Section 4 of the Vercel terms restricts Hobby use to personal or non-commercial projects. The recorded deployment decision is to await an eligible team for this commercial company assignment. Source: https://vercel.com/legal/terms
