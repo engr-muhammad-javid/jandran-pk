@@ -1,0 +1,41 @@
+name: Verify design review
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/**', 'package.json', 'tests/**', '.github/workflows/design-review.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-fund --no-audit
+      - run: npm run typecheck && npm run lint && npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Test static production export and capture website screenshots
+        run: |
+          python3 tests/serve.py >/tmp/design-server.log 2>&1 &
+          for i in {1..30}; do curl -fsS http://localhost:3000/ >/dev/null && break; sleep 1; done
+          node tests/browser.cjs
+      - name: Measure mobile Lighthouse scores
+        if: always() && hashFiles('out/index.html') != ''
+        run: node tests/lighthouse.mjs
+      - name: Save available evidence to the design repository
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for item in public/previews docs/QA_BROWSER_RESULTS.json docs/LIGHTHOUSE_RESULTS.json package-lock.json; do
+            if [ -e "$item" ]; then git add -- "$item"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record design validation evidence'
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,1 @@
+export default function NotFound(){return <main style={{padding:'12vh 8vw'}}><small>JANDRAN PETROLEUM SERVICES</small><h1>Page unavailable</h1><p>This address does not match a page in the design review.</p><a href="/">Return to the concept showcase</a></main>}
